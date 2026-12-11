@@ -7,7 +7,7 @@ TabMosaic is one pretrained diffusion model that answers conditional queries `p(
 ## Code and pretrained weights: coming soon
 
 The code and the pretrained weights are not available yet. 
-We will publish them in this repository as soon as the release is approved.
+We will publish them in this repository.
 
 To get notified, use **Watch → Custom → Releases** at the top of this page.
 
